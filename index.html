@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>sskplay</title>
+    <meta name="description" content="sskplay — mobile apps and games. Application software publishing, Incheon, Republic of Korea." />
+    <link rel="canonical" href="https://apps.sskplay.com/" />
+    <meta http-equiv="refresh" content="0; url=https://apps.sskplay.com/" />
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --line: #e5e5e5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #0f0f0f; --fg: #f0f0f0; --muted: #999; --line: #2a2a2a; }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1.25rem;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+      }
+      main { max-width: 480px; width: 100%; }
+      h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+      p.tag { margin: 0 0 1.5rem; color: var(--muted); }
+      a { color: inherit; }
+      .go {
+        display: inline-block;
+        padding: .6rem 1.1rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      address {
+        margin-top: 2.5rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        font-style: normal;
+        font-size: .8rem;
+        color: var(--muted);
+      }
+      address .name { font-weight: 600; color: var(--fg); }
+      address dl {
+        margin: .35rem 0 0;
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: .1rem .75rem;
+      }
+      address dt { opacity: .75; }
+      address dd { margin: 0; }
+      @media (max-width: 520px) {
+        address dl { grid-template-columns: 1fr; gap: 0; }
+        address dt { margin-top: .5rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>sskplay</h1>
+      <p class="tag">Small things I make.</p>
+      <a class="go" href="https://apps.sskplay.com/">View apps &amp; games &rarr;</a>
+
+      <address>
+        <span class="name">sskplay</span>
+        <dl>
+          <dt>Business Registration No.</dt>
+          <dd>172-05-03011</dd>
+          <dt>Address</dt>
+          <dd>222-J79, 30 Namdongseo-ro 236beon-gil, Namdong-gu, Incheon, Republic of Korea</dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+821033980882">+82 10-3398-0882</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:dev@sskplay.com">dev@sskplay.com</a></dd>
+        </dl>
+      </address>
+    </main>
+  </body>
+</html>
